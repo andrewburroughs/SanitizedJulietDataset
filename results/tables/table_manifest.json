@@ -1,0 +1,21 @@
+{
+  "llms": [
+    "Claude Opus 5.5",
+    "Claude Opus 4.6",
+    "GPT-OSS 20B",
+    "Gemma 4 12B",
+    "Qwen3-Coder 30B",
+    "Qwen3.5 9B",
+    "CodeGemma 7B",
+    "Ministral 3 8B",
+    "Mistral 7B Instruct",
+    "Gemma 4 E2B",
+    "Gemma 7B",
+    "CodeLlama 7B Instruct",
+    "Gemma 2B"
+  ],
+  "static": [
+    "Semgrep",
+    "Cppcheck"
+  ]
+}

@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Static-analysis baseline performance. Analyzer/parser failures are reported as invalid and are not converted to positive findings; coverage differs by analyzer, so $N$ is reported explicitly.}
+\label{tab:static_baselines}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Analyzer & $N$ & Invalid & Acc. & Prec. & Recall & F1 \\
+\midrule
+Semgrep & 29,326 & 528 & 50.90\% & 55.59\% & 7.42\% & 13.09\% \\
+Cppcheck & 13,134 & 18 & 53.65\% & 64.13\% & 16.30\% & 25.99\% \\
+\bottomrule
+\end{tabular}
+\end{table}

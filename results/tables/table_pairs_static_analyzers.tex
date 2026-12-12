@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Matched-pair outcomes for static analyzers. Percentages are calculated over applicable complete pairs. Analyzer or parser failures on either member are counted as invalid pairs. Cppcheck is evaluated only on the C subset.}
+\label{tab:static-pairs}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrr}
+\hline
+Analyzer & Scope & Pairs & Correct & Both YES & Both NO & Reversed & Invalid \\
+\hline
+Semgrep & All & 14,927 & 2.65 & 4.60 & 89.41 & 1.20 & 2.14 \
+Cppcheck & C only & 6,576 & 8.32 & 7.94 & 82.31 & 1.16 & 0.27 \
+\hline
+\end{tabular}
+\end{table}

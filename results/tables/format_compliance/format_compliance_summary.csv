@@ -1,0 +1,11 @@
+metric,count,percent
+total,29854,100.0
+stored_valid,29795,99.80237154150197
+strict_one_word,27615,92.50016748174448
+audit_parseable,29795,99.80237154150197
+parseable_noncompliant,2180,7.302204059757487
+no_yesno_token,35,0.11723722114289542
+both_yes_no,298,0.9981911971595097
+both_resolved_final_line,274,0.9177999598043813
+both_unresolved,24,0.08039123735512829
+stored_audit_disagreement,0,0.0

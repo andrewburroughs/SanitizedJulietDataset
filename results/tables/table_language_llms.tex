@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Conservative classification accuracy by programming language. Invalid or unparseable LLM outputs are treated as positive vulnerability findings.}
+\label{tab:language_results}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Model & C & Java & C\# \\
+\midrule
+Claude Opus 5.5 & 84.35\% & 88.08\% & 81.69\% \\
+Claude Opus 4.6 & 64.14\% & 69.81\% & 69.65\% \\
+GPT-OSS 20B & 59.26\% & 62.02\% & 62.26\% \\
+Gemma 4 12B & 58.24\% & 61.17\% & 61.88\% \\
+Qwen3-Coder 30B & 59.46\% & 60.53\% & 60.42\% \\
+Qwen3.5 9B & 59.40\% & 57.52\% & 60.98\% \\
+CodeGemma 7B & 52.76\% & 58.23\% & 57.61\% \\
+Ministral 3 8B & 53.29\% & 53.10\% & 56.19\% \\
+Mistral 7B Instruct & 51.22\% & 51.64\% & 55.41\% \\
+Gemma 4 E2B & 53.95\% & 52.24\% & 55.74\% \\
+Gemma 7B & 49.95\% & 50.01\% & 50.24\% \\
+CodeLlama 7B Instruct & 50.09\% & 49.27\% & 51.34\% \\
+Gemma 2B & 49.99\% & 50.03\% & 50.01\% \\
+\bottomrule
+\end{tabular}
+\end{table*}

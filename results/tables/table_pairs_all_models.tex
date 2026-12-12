@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\caption{Matched-pair outcomes (percent of 14,927 complete pairs per model). Independent uniform binary predictions have expected joint correctness of 25\%.}
+\label{tab:pairs}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\hline
+Model & Correct & Both YES & Both NO & Reversed & Invalid \\
+\hline
+Claude Opus 5.5 & 70.62 & 15.41 & 11.85 & 1.73 & 0.40 \\
+Claude Opus 4.6 & 38.55 & 27.92 & 29.48 & 4.02 & 0.03 \\
+GPT-OSS 20B & 28.40 & 16.13 & 48.81 & 6.65 & 0.00 \\
+Gemma 4 12B & 25.06 & 40.46 & 29.60 & 4.88 & 0.00 \\
+Qwen3-Coder 30B & 24.08 & 28.71 & 43.18 & 4.03 & 0.00 \\
+Qwen3.5 9B & 23.41 & 29.23 & 42.67 & 4.69 & 0.00 \\
+CodeGemma 7B & 16.25 & 59.37 & 19.41 & 4.97 & 0.00 \\
+Ministral 3 8B & 9.94 & 81.72 & 6.47 & 1.76 & 0.11 \\
+Mistral 7B Instruct & 7.50 & 85.99 & 3.89 & 2.44 & 0.19 \\
+Gemma 4 E2B & 10.87 & 9.89 & 76.15 & 2.83 & 0.25 \\
+Gemma 7B & 0.42 & 98.83 & 0.42 & 0.32 & 0.00 \\
+CodeLlama 7B Instruct & 4.00 & 2.73 & 87.65 & 3.93 & 1.69 \\
+Gemma 2B & 0.05 & 85.32 & 0.01 & 0.01 & 14.62 \\
+\hline
+\end{tabular}
+\end{table*}

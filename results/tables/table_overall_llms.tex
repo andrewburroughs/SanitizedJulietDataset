@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Conservative vulnerability-triage performance on the sanitized matched Juliet benchmark. Invalid or unparseable LLM outputs are treated as positive vulnerability findings.}
+\label{tab:overall_results}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & $N$ & Invalid & Accuracy & Precision & Recall & F1 \\
+\midrule
+Claude Opus 5.5 & 29,854 & 59 & 84.56\% & 83.33\% & 86.41\% & 84.84\% \\
+Claude Opus 4.6 & 29,854 & 4 & 67.26\% & 67.53\% & 66.50\% & 67.01\% \\
+GPT-OSS 20B & 29,854 & 0 & 60.88\% & 66.16\% & 44.54\% & 53.24\% \\
+Gemma 4 12B & 29,854 & 0 & 60.09\% & 59.10\% & 65.52\% & 62.14\% \\
+Qwen3-Coder 30B & 29,854 & 0 & 60.03\% & 61.72\% & 52.79\% & 56.91\% \\
+Qwen3.5 9B & 29,854 & 0 & 59.36\% & 60.82\% & 52.64\% & 56.43\% \\
+CodeGemma 7B & 29,854 & 0 & 55.64\% & 54.03\% & 75.62\% & 63.03\% \\
+Ministral 3 8B & 29,854 & 17 & 54.09\% & 52.33\% & 91.77\% & 66.65\% \\
+Mistral 7B Instruct & 29,854 & 28 & 52.56\% & 51.40\% & 93.68\% & 66.38\% \\
+Gemma 4 E2B & 29,854 & 43 & 54.02\% & 61.85\% & 21.00\% & 31.35\% \\
+Gemma 7B & 29,854 & 0 & 50.05\% & 50.03\% & 99.26\% & 66.52\% \\
+CodeLlama 7B Instruct & 29,854 & 282 & 50.24\% & 51.55\% & 7.90\% & 13.70\% \\
+Gemma 2B & 29,854 & 2,802 & 50.01\% & 50.00\% & 99.95\% & 66.66\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
